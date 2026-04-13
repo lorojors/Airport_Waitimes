@@ -181,7 +181,6 @@ WS   /ws?airport=JFK             — subscribe to live updates
 - **Push notifications** — integrate Web Push API in the frontend service worker
 - **Historical data** — replace `node-cache` with Redis and persist readings to PostgreSQL
 - **Alert thresholds** — add user preferences to trigger email/SMS via Twilio/SendGrid when wait > N minutes
-- **Mobile app** — the REST + WebSocket API is framework-agnostic; pair with React Native
 
 ---
 
