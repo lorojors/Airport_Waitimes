@@ -1,0 +1,18 @@
+.banner {
+  display: flex; align-items: center; gap: 12px;
+  background: var(--bg-3);
+  border: 1px solid var(--border);
+  border-left: 4px solid;
+  padding: 10px 14px;
+  animation: fade-up 0.2s ease;
+}
+.tag {
+  flex-shrink: 0;
+  font-family: var(--font-cond); font-size: 10px; font-weight: 700;
+  letter-spacing: 0.12em; text-transform: uppercase;
+  color: var(--bg); padding: 2px 8px; border-radius: 2px;
+}
+.text {
+  font-family: var(--font-cond); font-size: 13px; font-weight: 500;
+  letter-spacing: 0.03em; color: var(--text-2);
+}

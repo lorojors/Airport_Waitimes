@@ -1,0 +1,104 @@
+.header { background: var(--bg); border-bottom: 1px solid var(--border); }
+
+/* Top bar */
+.topBar { background: var(--accent); }
+.topInner {
+  max-width: 1200px; margin: 0 auto; padding: 0 1.5rem;
+  height: 30px; display: flex; align-items: center; justify-content: space-between;
+}
+.topDate { font-family: var(--font-cond); font-size: 11px; font-weight: 600; letter-spacing: 0.08em; color: var(--bg); }
+.topRight { display: flex; align-items: center; gap: 16px; }
+.livePill {
+  display: flex; align-items: center; gap: 5px;
+  font-family: var(--font-cond); font-size: 11px; font-weight: 700; letter-spacing: 0.1em;
+  color: var(--bg);
+}
+.liveDot {
+  width: 6px; height: 6px; border-radius: 50%; background: var(--bg);
+  animation: pulse-dot 1.2s infinite;
+}
+
+/* Masthead */
+.masthead { border-bottom: 3px solid var(--accent); }
+.mastheadInner {
+  max-width: 1200px; margin: 0 auto; padding: 1.25rem 1.5rem;
+  display: flex; align-items: center; justify-content: space-between; gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.brandBlock { display: flex; align-items: center; gap: 16px; }
+.brandAccent {
+  font-size: 36px; color: var(--accent);
+  line-height: 1;
+}
+.brandName {
+  font-family: var(--font-display);
+  font-size: clamp(42px, 6vw, 72px);
+  color: var(--text);
+  letter-spacing: 0.04em;
+  line-height: 0.9;
+}
+.brandTagline {
+  font-family: var(--font-cond);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-2);
+  margin-top: 4px;
+}
+
+.airportBadge {
+  display: flex; align-items: center; gap: 16px;
+  background: var(--bg-3);
+  border: 1px solid var(--border-2);
+  border-left: 4px solid var(--accent);
+  padding: 12px 20px;
+  border-radius: var(--radius);
+}
+.airportCode {
+  font-family: var(--font-display);
+  font-size: 48px;
+  color: var(--accent);
+  line-height: 1;
+  letter-spacing: 0.04em;
+}
+.airportInfo { display: flex; flex-direction: column; gap: 2px; }
+.airportName {
+  font-family: var(--font-cond);
+  font-size: 14px; font-weight: 600;
+  text-transform: uppercase; letter-spacing: 0.06em;
+  color: var(--text);
+}
+.airportCity {
+  font-size: 12px; color: var(--text-2);
+  font-family: var(--font-cond); letter-spacing: 0.04em;
+}
+
+/* Ticker */
+.tickerBar {
+  background: var(--bg-2);
+  border-top: 1px solid var(--border);
+  height: 32px;
+  display: flex; align-items: center;
+  overflow: hidden;
+}
+.tickerLabel {
+  flex-shrink: 0;
+  background: var(--accent-2);
+  color: #fff;
+  font-family: var(--font-cond); font-size: 11px; font-weight: 700;
+  letter-spacing: 0.1em;
+  padding: 0 12px;
+  height: 100%;
+  display: flex; align-items: center;
+}
+.tickerTrack { flex: 1; overflow: hidden; position: relative; }
+.tickerText {
+  display: inline-block;
+  font-family: var(--font-cond); font-size: 12px; font-weight: 500;
+  letter-spacing: 0.06em; text-transform: uppercase;
+  color: var(--text-2);
+  white-space: nowrap;
+  animation: ticker 40s linear infinite;
+}

@@ -1,0 +1,97 @@
+.dashboard {
+  padding: 1.5rem 0 3rem;
+  display: flex; flex-direction: column; gap: 1.5rem;
+}
+
+/* Status bar */
+.statusBar {
+  display: flex; align-items: center; justify-content: space-between;
+  background: var(--bg-2); border: 1px solid var(--border);
+  padding: 8px 14px;
+}
+.statusLeft { display: flex; align-items: center; gap: 10px; }
+.dot { width: 7px; height: 7px; border-radius: 50%; flex-shrink: 0; }
+.dotGreen { background: var(--accent-3); animation: pulse-dot 1.5s infinite; }
+.dotAmber { background: var(--accent); }
+.statusText {
+  font-family: var(--font-cond); font-size: 11px; font-weight: 700;
+  letter-spacing: 0.1em; color: var(--text-2);
+}
+.simBadge {
+  font-family: var(--font-cond); font-size: 10px; font-weight: 700;
+  letter-spacing: 0.1em; color: var(--text-3);
+  border: 1px solid var(--border); padding: 2px 7px;
+}
+.refreshBtn {
+  display: flex; align-items: center; gap: 6px;
+  background: transparent; border: 1px solid var(--border);
+  padding: 5px 12px; color: var(--text-2);
+  font-family: var(--font-cond); font-size: 10px; font-weight: 700;
+  letter-spacing: 0.12em; text-transform: uppercase;
+  transition: border-color 0.15s, color 0.15s;
+}
+.refreshBtn:hover:not(:disabled) { border-color: var(--accent); color: var(--accent); }
+.refreshBtn:disabled { opacity: 0.4; cursor: default; }
+
+/* Section */
+.section { display: flex; flex-direction: column; gap: 10px; }
+.sectionHead { display: flex; flex-direction: column; gap: 8px; }
+
+/* Main two-column grid */
+.mainGrid {
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: 1.5rem;
+  align-items: start;
+}
+@media (max-width: 900px) {
+  .mainGrid { grid-template-columns: 1fr; }
+}
+
+.leftCol  { display: flex; flex-direction: column; gap: 1.5rem; }
+.rightCol { display: flex; flex-direction: column; gap: 1.5rem; }
+
+/* Tips box */
+.tipsBox {
+  background: var(--bg-2);
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--accent);
+  padding: 1.25rem;
+}
+.tipsTitle {
+  font-family: var(--font-cond); font-size: 11px; font-weight: 700;
+  letter-spacing: 0.14em; color: var(--accent); margin-bottom: 10px;
+}
+.tipsList {
+  list-style: none; display: flex; flex-direction: column; gap: 8px;
+}
+.tipsList li {
+  font-family: var(--font-cond); font-size: 13px; font-weight: 500;
+  letter-spacing: 0.03em; color: var(--text-2);
+  padding-left: 12px; position: relative;
+}
+.tipsList li::before {
+  content: '›'; position: absolute; left: 0;
+  color: var(--accent); font-size: 14px;
+}
+
+/* Tab bar */
+.tabRow {
+  display: flex; align-items: center;
+  justify-content: space-between; gap: 1rem;
+}
+.tabs {
+  display: flex; gap: 0;
+  border: 1px solid var(--border);
+}
+.tab {
+  padding: 6px 16px;
+  background: transparent; border: none;
+  border-right: 1px solid var(--border);
+  font-family: var(--font-cond); font-size: 11px; font-weight: 700;
+  letter-spacing: 0.1em; text-transform: uppercase;
+  color: var(--text-3); transition: background 0.15s, color 0.15s;
+}
+.tab:last-child { border-right: none; }
+.tab:hover { color: var(--text); background: var(--bg-3); }
+.tabActive { background: var(--accent) !important; color: var(--bg) !important; }

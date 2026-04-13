@@ -1,0 +1,91 @@
+.wrap { background: var(--bg-2); border: 1px solid var(--border); }
+
+.toolbar {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: 12px 16px; border-bottom: 1px solid var(--border);
+  flex-wrap: wrap;
+}
+.searchBox {
+  display: flex; align-items: center; gap: 8px;
+  background: var(--bg-3); border: 1px solid var(--border);
+  padding: 7px 12px; flex: 1; max-width: 360px;
+}
+.searchBox svg { color: var(--text-3); flex-shrink: 0; }
+.filterInput {
+  flex: 1; background: transparent; border: none;
+  color: var(--text); font-size: 12px; outline: none;
+  font-family: var(--font-cond); font-weight: 500; letter-spacing: 0.04em;
+}
+.filterInput::placeholder { color: var(--text-3); text-transform: uppercase; font-size: 11px; }
+
+.toolbarRight { display: flex; align-items: center; gap: 12px; }
+.simTag {
+  font-family: var(--font-cond); font-size: 10px; font-weight: 700;
+  letter-spacing: 0.1em; color: var(--text-3);
+  border: 1px solid var(--border); padding: 3px 8px;
+}
+.count {
+  font-family: var(--font-cond); font-size: 11px; font-weight: 700;
+  letter-spacing: 0.1em; color: var(--text-3);
+}
+
+.tableWrap { overflow-x: auto; }
+.table { width: 100%; border-collapse: collapse; min-width: 600px; }
+
+.headRow { background: var(--bg-3); border-bottom: 2px solid var(--accent); }
+.th {
+  text-align: left; padding: 9px 14px;
+  font-family: var(--font-cond); font-size: 10px; font-weight: 700;
+  letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-3);
+  white-space: nowrap;
+}
+
+.row { border-bottom: 1px solid var(--border); transition: background 0.1s; }
+.row:last-child { border-bottom: none; }
+.row:hover { background: var(--bg-3); }
+
+.td { padding: 10px 14px; vertical-align: middle; }
+.skelCell { height: 14px; }
+
+.flightNum {
+  font-family: var(--font-display); font-size: 16px; letter-spacing: 0.04em;
+  color: var(--text); white-space: nowrap;
+}
+.airline {
+  font-family: var(--font-cond); font-size: 12px; font-weight: 600;
+  letter-spacing: 0.04em; color: var(--text-2); white-space: nowrap;
+}
+.airport {
+  font-family: var(--font-display); font-size: 18px; letter-spacing: 0.04em;
+  color: var(--accent);
+}
+.time {
+  display: block; font-family: var(--font-mono); font-size: 13px;
+  font-weight: 600; color: var(--text);
+}
+.newTime {
+  display: block; font-family: var(--font-mono); font-size: 12px;
+  color: var(--accent); text-decoration: line-through solid var(--text-3);
+}
+.gate {
+  font-family: var(--font-cond); font-size: 12px; font-weight: 600;
+  letter-spacing: 0.04em; color: var(--text-3); white-space: nowrap;
+}
+.statusPill {
+  display: inline-block;
+  font-family: var(--font-cond); font-size: 10px; font-weight: 700;
+  letter-spacing: 0.1em; text-transform: uppercase;
+  padding: 3px 8px; border-radius: 2px; white-space: nowrap;
+}
+.notice {
+  padding: 2rem 1.5rem;
+  font-family: var(--font-cond); font-size: 14px; font-weight: 500;
+  letter-spacing: 0.04em; color: var(--text-2);
+  background: var(--bg-2); border: 1px solid var(--border);
+  border-left: 4px solid var(--accent);
+}
+.empty {
+  padding: 2rem; text-align: center;
+  font-family: var(--font-cond); font-size: 13px; font-weight: 600;
+  letter-spacing: 0.06em; text-transform: uppercase; color: var(--text-3);
+}

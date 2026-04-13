@@ -1,0 +1,66 @@
+.nav { background: var(--bg-2); border-bottom: 1px solid var(--border); }
+.inner {
+  max-width: 1200px; margin: 0 auto; padding: 0.75rem 1.5rem;
+  display: flex; align-items: center; gap: 1.5rem; flex-wrap: wrap;
+}
+.label { flex-shrink: 0; }
+.pills { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; position: relative; }
+
+.pill {
+  display: flex; align-items: center; gap: 6px;
+  padding: 5px 12px;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--text-2);
+  border-radius: 2px;
+  font-family: var(--font-cond);
+  font-size: 12px; font-weight: 600;
+  letter-spacing: 0.06em; text-transform: uppercase;
+  transition: all 0.15s;
+}
+.pill:hover { border-color: var(--accent); color: var(--text); }
+.pill.active { background: var(--accent); border-color: var(--accent); color: var(--bg); }
+
+.pillCode { font-family: var(--font-display); font-size: 15px; letter-spacing: 0.04em; }
+.pillCity { display: none; }
+@media (min-width: 768px) { .pillCity { display: inline; } }
+
+.searchBtn {
+  display: flex; align-items: center; gap: 6px;
+  padding: 5px 12px;
+  border: 1px dashed var(--border-2);
+  background: transparent; color: var(--text-2);
+  border-radius: 2px;
+  font-family: var(--font-cond); font-size: 11px; font-weight: 700;
+  letter-spacing: 0.1em; text-transform: uppercase;
+  transition: all 0.15s;
+}
+.searchBtn:hover { border-color: var(--accent); color: var(--accent); }
+
+.searchWrap { position: relative; }
+.dropdown {
+  position: absolute; top: calc(100% + 8px); right: 0;
+  width: 300px; background: var(--bg-3);
+  border: 1px solid var(--border-2); border-top: 3px solid var(--accent);
+  border-radius: var(--radius); z-index: 50;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.6);
+  animation: fade-up 0.15s ease;
+}
+.input {
+  width: 100%; padding: 10px 14px;
+  background: transparent; border: none; border-bottom: 1px solid var(--border);
+  color: var(--text); font-size: 13px; outline: none;
+  font-family: var(--font-body);
+}
+.input::placeholder { color: var(--text-3); }
+.list { max-height: 280px; overflow-y: auto; list-style: none; }
+.option {
+  width: 100%; display: flex; align-items: center; gap: 10px;
+  padding: 9px 14px; background: transparent; border: none;
+  color: var(--text); text-align: left; transition: background 0.1s;
+}
+.option:hover { background: var(--bg-4); }
+.optCode { font-family: var(--font-display); font-size: 16px; color: var(--accent); min-width: 36px; }
+.optName { font-size: 12px; color: var(--text); flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-family: var(--font-cond); font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; }
+.optCity { font-size: 11px; color: var(--text-2); }
+.empty { padding: 12px 14px; color: var(--text-3); font-size: 12px; }

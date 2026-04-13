@@ -1,0 +1,28 @@
+.bar {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 1rem; flex-wrap: wrap;
+  background: var(--bg-3);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--accent);
+  padding: 10px 16px;
+}
+.left {
+  display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+  font-family: var(--font-cond); font-size: 12px; font-weight: 600;
+  letter-spacing: 0.06em; text-transform: uppercase; color: var(--text-2);
+}
+.city { color: var(--text); }
+.sep { color: var(--text-3); }
+.temp { font-family: var(--font-mono); color: var(--text); font-size: 12px; }
+.wind, .humidity { color: var(--text-3); }
+
+.right { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
+.riskLabel {
+  font-family: var(--font-cond); font-size: 11px; font-weight: 700;
+  letter-spacing: 0.12em; text-transform: uppercase;
+}
+.simTag {
+  font-family: var(--font-cond); font-size: 10px; font-weight: 700;
+  letter-spacing: 0.1em; color: var(--text-3);
+  border: 1px solid var(--border); padding: 2px 6px; border-radius: 2px;
+}

@@ -1,0 +1,55 @@
+.list { list-style: none; display: flex; flex-direction: column; gap: 2px; }
+
+.skelCard { height: 80px; }
+
+.card {
+  display: flex; align-items: stretch;
+  background: var(--bg-2);
+  border: 1px solid var(--border);
+  border-left: none;
+  transition: border-color 0.15s, background 0.15s;
+  overflow: hidden;
+}
+.card:hover { background: var(--bg-3); border-color: var(--border-2); }
+
+.strip { width: 4px; flex-shrink: 0; }
+
+.iconCell {
+  width: 56px; flex-shrink: 0;
+  display: flex; align-items: center; justify-content: center;
+  border-right: 1px solid var(--border);
+  background: var(--bg-3);
+}
+.icon { font-size: 18px; }
+
+.info {
+  flex: 1; padding: 14px 16px; min-width: 0;
+  display: flex; flex-direction: column; gap: 5px;
+}
+.nameRow { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.name { font-family: var(--font-cond); font-size: 15px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--text); }
+.lane {
+  font-family: var(--font-cond); font-size: 10px; font-weight: 700;
+  letter-spacing: 0.1em; text-transform: uppercase;
+  color: var(--text-3); border: 1px solid var(--border);
+  padding: 1px 6px; border-radius: 2px;
+}
+.detail { font-size: 11px; color: var(--text-3); font-family: var(--font-cond); letter-spacing: 0.04em; }
+.barTrack { height: 3px; background: var(--bg-4); margin-top: 2px; }
+.barFill { height: 100%; transition: width 0.6s ease; }
+
+.right {
+  flex-shrink: 0; padding: 12px 16px;
+  display: flex; flex-direction: column; align-items: flex-end; justify-content: center; gap: 6px;
+  border-left: 1px solid var(--border);
+}
+.waitBlock {
+  display: flex; align-items: baseline; gap: 3px;
+  padding: 6px 12px; border-radius: var(--radius);
+}
+.waitNum { font-family: var(--font-display); font-size: 30px; line-height: 1; letter-spacing: 0.02em; }
+.waitUnit { font-family: var(--font-cond); font-size: 11px; font-weight: 700; letter-spacing: 0.08em; }
+.statusRow { display: flex; align-items: center; gap: 6px; }
+.statusLabel { font-family: var(--font-cond); font-size: 11px; font-weight: 700; letter-spacing: 0.1em; }
+.trend { font-size: 14px; font-weight: 700; }
+.empty { color: var(--text-3); font-size: 13px; padding: 1rem 0; font-family: var(--font-cond); letter-spacing: 0.04em; }
